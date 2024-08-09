@@ -1,9 +1,9 @@
-* real-time open-source rendering framework (DXR and VKR abstraction layer) 
+* RT open-source rendering framework 
+* DXR and VKR abstraction layer 
 * targeted for rapid prototyping
 
 ## Concepts
-* Render graph
-  *  A render graph is formed from a number of component render passes [ref.](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/tutorials/02-implementing-a-render-pass.md).
+* Render graph: formed from a number of component render passes [ref.](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/tutorials/02-implementing-a-render-pass.md)
 * renderpass: Developers can write renderpass to expand it. 
   * Every [renderpass](https://www.programmersought.com/article/99568148034/) 
     * ~(**Falcor 4.4 does not have renderpass!**) includes:~
