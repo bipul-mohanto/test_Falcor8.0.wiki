@@ -149,4 +149,6 @@ cmake -G "Visual Studio 17 2022" ..\..
 - Mogwai ( render graphs) run
 - load script: (ctrl+o) -> `\tests\image_tests\renderpasses\graphs` (render passes)
 - load scene: (ctrl+shift+o) -> `\media\Arcade\Arcade.pyscene`
- 
+- create a new renderpass library: cmd -> `make_new_render_pass.bat <name>` 
+
+diff btw. renderpass library and sample application `tools/make_new_sample_app.bat <Name>`
