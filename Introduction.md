@@ -4,12 +4,13 @@
 
 ### Concepts to understand
 * Render graph: formed from a number of component render passes [ref.](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/tutorials/02-implementing-a-render-pass.md)
+  * render scripts (creating `render graphs`, high-level scripting of Mogwai) 
 * renderpass: Developers can write renderpass to expand it. 
   * Every [renderpass](https://www.programmersought.com/article/99568148034/) 
     * ~(**Falcor 4.4 does not have renderpass!**) includes:~
     
 * supports both rasterization and ray tracing (???) 
-  * (reusing the same resources between raster and raytracing is possible).
+  * (reusing the same resources btw. raster and raytracing is possible).
   * VRS? I know deferred shading is already supported
     * NVAPI backend, then why not VRS?
 
