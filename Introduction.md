@@ -2,7 +2,7 @@
 * DXR and VKR abstraction layer 
 * targeted for rapid prototyping
 
-## Concepts
+### Concepts to understand
 * Render graph: formed from a number of component render passes [ref.](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/tutorials/02-implementing-a-render-pass.md)
 * renderpass: Developers can write renderpass to expand it. 
   * Every [renderpass](https://www.programmersought.com/article/99568148034/) 
@@ -106,9 +106,10 @@ There are two major points that need to be considered to **optimize renderpass**
 
 ***
 ### Troubleshooting
-* ~tutorial series, Falcor 3.1.0, visual studo 2017 linking error~
-* support HLSL (yes)? or only Slang? Earlier versions, 3.1.0 seems like supported HLSL, what about v4.4?
-* how to load scene (what .pyscene ?), .fbx is working fine, but why .obj looks darker?
+- [x] ~tutorial series, Falcor 3.1.0, visual studo 2017 linking error~
+- [ ] VS2022 Build error
+- [x] support HLSL (yes)? or only Slang? Earlier versions, 3.1.0 seems like supported HLSL, what about v4.4?
+- [ ] how to load scene (what .pyscene ?), .fbx is working fine, but why .obj looks darker?
 
 ---
 
