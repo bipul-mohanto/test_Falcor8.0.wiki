@@ -113,7 +113,6 @@ There are two major points that need to be considered to **optimize renderpass**
 
 ---
 
-### HowToProgram?
 
 ### Resources
 * [Falcor Home](https://developer.nvidia.com/falcor)
@@ -143,3 +142,11 @@ cmake -G "Visual Studio 17 2022" ..\..
 * RTXDI
 * NRD
 * [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main)
+
+***
+### How To Program?
+`Render graph` is calling `render passes`
+- Mogwai ( render graphs) run
+- load script: (ctrl+o) -> `\tests\image_tests\renderpasses\graphs` (render passes)
+- load scene: (ctrl+shift+o) -> `\media\Arcade\Arcade.pyscene`
+ 
