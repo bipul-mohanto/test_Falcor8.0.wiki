@@ -1,0 +1,1 @@
+* Integrating OpenXR with the NVIDIA Falcor Framework can enhance its capabilities by enabling cross-platform virtual reality (VR) and augmented reality (AR) support. 
