@@ -149,6 +149,10 @@ cmake -G "Visual Studio 17 2022" ..\..
 
 ### Building
 1. Open the CMD and run `cmake --preset windows-vs2022`
+```
+  "windows-vs2022"           - Windows VS2022
+  "windows-ninja-msvc"       - Windows Ninja/MSVC
+```
 1. Run `setup_vs2022.bat`
 1. Open `Falcor\build\windows-vs2022\Falcor.sln`
 1. Build the solution
