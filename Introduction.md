@@ -145,6 +145,14 @@ cmake -G "Visual Studio 17 2022" ..\..
 * [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main)
 
 ***
+***
+
+### Building
+1. Open the CMD and run `cmake --preset windows-vs2022`
+1. Run `setup_vs2022.bat`
+1. Open `Falcor\build\windows-vs2022\Falcor.sln`
+1. Build the solution
+
 ### How To Program?
 `Render graph` is calling `render passes`
 - Mogwai ( render graphs) run
