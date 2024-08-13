@@ -1,13 +1,11 @@
-### 1. BUILDING Falcor: CMAKE GUI 👎🏽 
-
-### 1.1. Prerequisites (Compulsory)
+### Prerequisites (Compulsory)
   - Win10 v20H2 or newer
   - Visual Studio 2022 ~2019~
   - Windows 10 SDK Latest
   - RTX GPU and latest driver
   - `Developer mode enable` in Windows OS (search `For Developers` in windows)
 
-### 1.2. Installation (Optional) 
+### Installation (Optional Libraries) 
 1. Windows 10 Graphics Tools (to **run DX12 application with debug layer enabled**). Two ways to install it, 
     1. Check on the `windows` icon of your computer, then search `Manage Optional Features`. Search in the `Installed features` if you have already the `Graphics Tools`. If you don't have it, add on the `Add a feature` and search `Graphics tools`. If this does not work for you go to next option.
     1. Download an offline [package](https://docs.microsoft.com/en-us/windows-hardware/test/hlk/#supplemental-content-for-graphics-media-and-mean-time-between-failures-mtbf-tests) as `.zip` that matches the OS
@@ -24,69 +22,53 @@
      - create include folder and add the files, except the internal folder
 1. MDL_SDK: download the zip file, unzip, rename `mdl-sdk` and paste in `packman`   
 1. Microsoft DirectX 12 Agility SDK -- `packman/agility-sdk`
-1. CUDA support (`C:\Falcor\Source\Samples\CudaInterop\README.md`) -- **pending**
+1. CUDA support ~(`C:\Falcor\Source\Samples\CudaInterop\README.md`)~ 
 
+## BUILDING Falcor: CMAKE GUI is not recommended 👎🏽
 
-### 1.3. Run `setup_vs2022.bat`
-   - The solution files are written to `build/windows-vs2022` and the binary output is located in `build/windows-vs2022/bin`
-     - `Falcor.sln`
-
-## 2. BUILDING Falcor: CMAKE CLI 👍🏽 👍🏽 👍🏽 
+*** 
+## BUILDING Falcor: CMAKE CLI 👍🏽 👍🏽 👍🏽 
 1. Open the CMD and run `cmake --preset windows-vs2022`
 1. Run `setup_vs2022.bat`
 1. Open `Falcor\build\windows-vs2022\Falcor.sln`
 1. Build the solution
 
-```js
-// Before Optional Libraries Added
--- FALCOR_HAS_D3D12: TRUE
--- FALCOR_HAS_VULKAN: ON
--- FALCOR_HAS_AFTERMATH: OFF
--- FALCOR_HAS_NVAPI: OFF
--- FALCOR_HAS_PIX: ON
--- FALCOR_HAS_CUDA: ON
--- FALCOR_HAS_OPTIX: OFF
--- FALCOR_HAS_D3D12_AGILITY_SDK: ON
--- FALCOR_HAS_NRD: ON
--- FALCOR_HAS_DLSS: ON
--- FALCOR_HAS_NV_USD: ON
--- FALCOR_HAS_MDL_SDK: OFF
--- FALCOR_ENABLE_USD: ON
-```
-
 #### After Optional Library Added
 * See the `CMakeLists.txt` for missing (optional) libraries
-  * optix: see previous 1.2 (4)
-  * aftermath: see previous 1.2 (3)
-  * nvapi: see previous 1.2 (2)
-  * mdl-sdk: see previous 1.2 (5)
+  * optix: see previous  (4)
+  * aftermath: see previous  (3)
+  * nvapi: see previous (2)
+  * mdl-sdk: see previous (5)
+* If the Optional Libraries are appropriate: 
 
-```js
--- FALCOR_HAS_D3D12: TRUE
--- FALCOR_HAS_VULKAN: ON
--- FALCOR_HAS_AFTERMATH: ON
--- FALCOR_HAS_NVAPI: ON
--- FALCOR_HAS_PIX: ON
--- FALCOR_HAS_CUDA: ON
--- FALCOR_HAS_OPTIX: ON
--- FALCOR_HAS_D3D12_AGILITY_SDK: ON
--- FALCOR_HAS_NRD: ON
--- FALCOR_HAS_DLSS: ON
--- FALCOR_HAS_NV_USD: ON
--- FALCOR_HAS_MDL_SDK: ON
--- FALCOR_ENABLE_USD: ON
+```diff 
+- FALCOR_HAS_D3D12: TRUE
++ FALCOR_HAS_D3D12: TRUE
+- FALCOR_HAS_VULKAN: ON
++ FALCOR_HAS_VULKAN: ON
+- FALCOR_HAS_AFTERMATH: OFF
++ FALCOR_HAS_AFTERMATH: ON
+- FALCOR_HAS_NVAPI: OFF
++ FALCOR_HAS_NVAPI: ON
+- FALCOR_HAS_PIX: ON
++ FALCOR_HAS_PIX: ON
+- FALCOR_HAS_CUDA: ON
++ FALCOR_HAS_CUDA: ON
+- FALCOR_HAS_OPTIX: OFF
++ FALCOR_HAS_OPTIX: ON
+- FALCOR_HAS_D3D12_AGILITY_SDK: ON
++ FALCOR_HAS_D3D12_AGILITY_SDK: ON
+- FALCOR_HAS_NRD: ON
++ FALCOR_HAS_NRD: ON
+- FALCOR_HAS_DLSS: ON
++ FALCOR_HAS_DLSS: ON
+- FALCOR_HAS_NV_USD: ON
++ FALCOR_HAS_NV_USD: ON
+- FALCOR_HAS_MDL_SDK: OFF
++ FALCOR_HAS_MDL_SDK: ON
+- FALCOR_ENABLE_USD: ON
++ FALCOR_ENABLE_USD: ON
 ```
-
-
-
-
-***
-### Troubleshooting
-- [x] ~tutorial series, Falcor 3.1.0, visual studo 2017 linking error~
-- [x] VS2022 Build error
-- [x] support HLSL (yes) (earlier versions, 3.1.0 seems like supported HLSL, what about v4.4)
-- [ ] how to edit and load scene (what .pyscene ?), 
-- [ ] .fbx is working fine, but why .obj looks darker?
 
 ---
 
