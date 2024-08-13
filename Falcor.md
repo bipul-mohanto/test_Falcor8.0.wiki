@@ -83,11 +83,7 @@
   * [GettingStartedWithRTXRayTracing-Github](https://github.com/NVIDIAGameWorks/GettingStartedWithRTXRayTracing)
 
 
-***
-* DLSS
-* RTXDI
-* NRD: denoiser
-* [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main)
+
 ***
 
 ### Building (last updated CLI)
