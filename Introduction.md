@@ -16,10 +16,13 @@
 * The render graph ensures that passes are executed in the correct order, respecting dependencies. For example, a lighting pass cannot run until the geometry pass has generated the necessary depth and color buffers.
 
 #### renderpass
-* Developers can write renderpass to expand it. 
+* Developers can write renderpass to expand it (Falcor). 
   * Every [renderpass](https://www.programmersought.com/article/99568148034/) 
     * ~(**Falcor 4.4 does not have renderpass!**) includes:~
 * Each render pass typically performs a specific task, such as shading, lighting, post-processing, or any other operation that manipulates the image or scene data before it is output to the screen.
+* examples: geometry, shadow, lighting, post-process, final composition Pass
+* inputs and outputs are normally textures or buffers
+* Modularity and Reusability: designed to be modular
 
 ***    
 
