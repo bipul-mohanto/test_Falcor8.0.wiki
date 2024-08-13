@@ -5,7 +5,7 @@
 * It also handles visual experience improvement, distortion, and prediction after the content is generated from the game logic.
 ***
 
-
+- OpenVR support is deprecated at Falcor4.2
 - Integrating OpenXR with the NVIDIA Falcor Framework can enhance its capabilities by enabling cross-platform virtual reality (VR) and augmented reality (AR) support. 
 - [OpenXR-SDK](https://github.com/KhronosGroup/OpenXR-SDK) 👎🏽 , used vcpkg 👍🏽 
 ```
