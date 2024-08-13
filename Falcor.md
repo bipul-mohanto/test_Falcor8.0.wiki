@@ -1,4 +1,5 @@
 ### 1. BUILDING Falcor: CMAKE GUI 👎🏽 
+
 ### 1.1. Prerequisites (Compulsory)
   - Win10 v20H2 or newer
   - Visual Studio 2022 ~2019~
@@ -22,8 +23,8 @@
    - copy optix install folder and paste `packman\optix`
      - create include folder and add the files, except the internal folder
 1. MDL_SDK: download the zip file, unzip, rename `mdl-sdk` and paste in `packman`   
-1. CUDA support (`C:\Falcor\Source\Samples\CudaInterop\README.md`) -- **pending**
 1. Microsoft DirectX 12 Agility SDK -- `packman/agility-sdk`
+1. CUDA support (`C:\Falcor\Source\Samples\CudaInterop\README.md`) -- **pending**
 
 
 ### 1.3. Run `setup_vs2022.bat`
@@ -82,9 +83,10 @@
 ***
 ### Troubleshooting
 - [x] ~tutorial series, Falcor 3.1.0, visual studo 2017 linking error~
-- [ ] VS2022 Build error
-- [x] support HLSL (yes)? or only Slang? Earlier versions, 3.1.0 seems like supported HLSL, what about v4.4?
-- [ ] how to load scene (what .pyscene ?), .fbx is working fine, but why .obj looks darker?
+- [x] VS2022 Build error
+- [x] support HLSL (yes) (earlier versions, 3.1.0 seems like supported HLSL, what about v4.4)
+- [ ] how to edit and load scene (what .pyscene ?), 
+- [ ] .fbx is working fine, but why .obj looks darker?
 
 ---
 
@@ -100,28 +102,13 @@
 
 
 ***
-### OpenXR
-* OpenVR support is deprecated at Falcor4.2
-* https://github.com/KhronosGroup/OpenXR-SDK
-
-
-```
-cmake -G "Visual Studio 17 2022" ..\..
-```
-
-* * see: https://github.com/bipul-mohanto/fovtix/wiki/OpenXR-Update
-
-
-***
 * DLSS
 * RTXDI
-* NRD
+* NRD: denoiser
 * [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main)
-
-***
 ***
 
-### Building
+### Building (last updated CLI)
 1. Open the CMD and run `cmake --preset windows-vs2022`
 ```
   "windows-vs2022"           - Windows VS2022
