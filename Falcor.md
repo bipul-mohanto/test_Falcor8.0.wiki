@@ -35,9 +35,9 @@
 // if use visual studio code
   "windows-ninja-msvc"       - Windows Ninja/MSVC
 ```
-1. visual studio: Run `setup_vs2022.bat`; visual studio code: `setup.bat`
-1. visual studio: Open `Falcor\build\windows-vs2022\Falcor.sln`; visual studio code: `...`
-1. visual studio: Build the solution (two workflows: 1) Mogwei, 2) Samples); visual studio code: `...`
+2. visual studio: Run `setup_vs2022.bat`; visual studio code: `setup.bat`
+3. visual studio: Open `Falcor\build\windows-vs2022\Falcor.sln`; visual studio code: `...`
+4. visual studio: Build the solution (two workflows: 1) Mogwei, 2) Samples); visual studio code: `...`
 
 
 #### After Optional Library Added
@@ -100,7 +100,7 @@ Two workflows:
 - load scene: (ctrl+shift+o) -> `\media\Arcade\Arcade.pyscene`
 - create a new renderpass library: cmd -> `make_new_render_pass.bat <name>` 
 
-1. sample application 
+2. sample application 
 * `tools/make_new_sample_app.bat sample_application_name`
 
 
