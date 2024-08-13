@@ -27,11 +27,18 @@
 ## BUILDING Falcor: CMAKE GUI is not recommended 👎🏽
 
 *** 
-## BUILDING Falcor: CMAKE CLI 👍🏽 👍🏽 👍🏽 
-1. Open the CMD and run `cmake --preset windows-vs2022`
-1. Run `setup_vs2022.bat`
-1. Open `Falcor\build\windows-vs2022\Falcor.sln`
-1. Build the solution
+## BUILDING: CMAKE CLI 👍🏽 👍🏽 👍🏽 
+1. Open the CMD and run `cmake --preset windows-vs2022`, I had some unexpected error with VS2017, therefore VS2019 or the latest recommended 
+```
+// if use visual studio 2022
+  "windows-vs2022"           - Windows VS2022
+// if use visual studio code
+  "windows-ninja-msvc"       - Windows Ninja/MSVC
+```
+1. visual studio: Run `setup_vs2022.bat`; visual studio code: `setup.bat`
+1. visual studio: Open `Falcor\build\windows-vs2022\Falcor.sln`; visual studio code: `...`
+1. visual studio: Build the solution (two workflows: 1) Mogwei, 2) Samples); visual studio code: `...`
+
 
 #### After Optional Library Added
 * See the `CMakeLists.txt` for missing (optional) libraries
@@ -81,28 +88,20 @@
   * [ACM SIGGRAPH 2018](http://intro-to-dxr.cwyman.org/)
   * [DxrTutorials](https://github.com/NVIDIAGameWorks/DxrTutorials)
   * [GettingStartedWithRTXRayTracing-Github](https://github.com/NVIDIAGameWorks/GettingStartedWithRTXRayTracing)
-
-
-
 ***
 
-### Building (last updated CLI)
-1. Open the CMD and run `cmake --preset windows-vs2022`
-```
-  "windows-vs2022"           - Windows VS2022
-  "windows-ninja-msvc"       - Windows Ninja/MSVC
-```
-1. Run `setup_vs2022.bat`
-1. Open `Falcor\build\windows-vs2022\Falcor.sln`
-1. Build the solution
 
-### How To Program?
-`Render graph` is calling `render passes`
-- Mogwai ( render graphs) run
+
+### How To Program
+Two workflows: 
+1. Mogwai ( render graphs) run
+  - `Render graph` is calling `renderpasses`
 - load script: (ctrl+o) -> `\tests\image_tests\renderpasses\graphs` (render passes)
 - load scene: (ctrl+shift+o) -> `\media\Arcade\Arcade.pyscene`
 - create a new renderpass library: cmd -> `make_new_render_pass.bat <name>` 
 
-### renderpass library vs. sample application 
+1. sample application 
 * `tools/make_new_sample_app.bat sample_application_name`
-* `tools/make_new_render_pass.bat renderPass_name`
+
+
+### diff. btw. mogwei and sample application
