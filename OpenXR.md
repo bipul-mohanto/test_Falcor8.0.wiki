@@ -11,3 +11,11 @@ cmake -G "Visual Studio 17 Win64" ..\..
 //open: build\win64\OPENXR.sln
 // build Loader
 ```
+
+
+```
+
+    # this is heuristically generated, and may not be correct
+    find_package(OpenXR CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE OpenXR::headers OpenXR::openxr_loader)
+```
