@@ -1,3 +1,5 @@
+[Falcor Home](https://developer.nvidia.com/falcor), and [git](https://github.com/NVIDIAGameWorks/Falcor)
+
 ### Prerequisites (Compulsory)
   - Win10 v20H2 or newer
   - Visual Studio 2022 ~2019~
@@ -81,8 +83,7 @@
 
 
 ### Resources
-* [Falcor Home](https://developer.nvidia.com/falcor)
-  - [git](https://github.com/NVIDIAGameWorks/Falcor)
+
 * [Ray tracing gems ebook](https://library.oapen.org/bitstream/20.500.12657/22837/1/1007324.pdf)
 * [OlD: Chris Wyman: Falcor 3.1.0 Tutorial Series: code does not work, but documentation is good](http://cwyman.org/code/dxrTutors/dxr_tutors.md.html) 👍🏽 
   * [ACM SIGGRAPH 2018](http://intro-to-dxr.cwyman.org/)
