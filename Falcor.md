@@ -79,30 +79,11 @@
 + FALCOR_ENABLE_USD: ON
 ```
 
----
-
-
-### Resources
-
-* [Ray tracing gems ebook](https://library.oapen.org/bitstream/20.500.12657/22837/1/1007324.pdf)
+### Old Resources (not recommended)
+* [Ray tracing gems ebook (2019)](https://library.oapen.org/bitstream/20.500.12657/22837/1/1007324.pdf)
 * [OlD: Chris Wyman: Falcor 3.1.0 Tutorial Series: code does not work, but documentation is good](http://cwyman.org/code/dxrTutors/dxr_tutors.md.html) 👍🏽 
   * [ACM SIGGRAPH 2018](http://intro-to-dxr.cwyman.org/)
-  * [DxrTutorials](https://github.com/NVIDIAGameWorks/DxrTutorials)
-  * [GettingStartedWithRTXRayTracing-Github](https://github.com/NVIDIAGameWorks/GettingStartedWithRTXRayTracing)
-***
+* [DxrTutorials](https://github.com/NVIDIAGameWorks/DxrTutorials)
+* [GettingStartedWithRTXRayTracing-Github](https://github.com/NVIDIAGameWorks/GettingStartedWithRTXRayTracing)
 
 
-
-### How To Program
-Two workflows: 
-1. Mogwai ( render graphs) run
-  - `Render graph` is calling `renderpasses`
-- load script: (ctrl+o) -> `\tests\image_tests\renderpasses\graphs` (render passes)
-- load scene: (ctrl+shift+o) -> `\media\Arcade\Arcade.pyscene`
-- create a new renderpass library: cmd -> `make_new_render_pass.bat <name>` 
-
-2. sample application 
-* `tools/make_new_sample_app.bat sample_application_name`
-
-
-### diff. btw. mogwei and sample application
