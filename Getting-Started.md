@@ -44,14 +44,15 @@
 - load script first: (ctrl+o) -> `\tests\image_tests\renderpasses\graphs` (renderpasses)
 - load scene second: (ctrl+shift+o) -> `\media\Arcade\Arcade.pyscene`
 - create a new `renderpass` library: 
-  - cmd -> `make_new_render_pass.bat test_name`
-
+  1. cmd -> `make_new_render_pass.bat test_name`
+  2. `Source/RenderPasses/CMakeLists.txt`, add `add_subdirectory(test_name)`
 ```
 Source\RenderPasses\test_name\CMakeLists.txt
 Source\RenderPasses\test_name\test_name.cpp
 Source\RenderPasses\test_name\test_name.h
-// what about .slang?
+// what about .slang naming?
 ```
+   
 
 
 2. Sample Applications (`Samples`)
