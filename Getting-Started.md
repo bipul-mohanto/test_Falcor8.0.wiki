@@ -37,8 +37,8 @@
 
 
 
-### Two main workflows 
-1. Mogwai 
+## Two main workflows 
+### 1. Mogwai 
 - recommended workflow   
 - Mogwai runs renderGraphs
   - Source/Falcor/RenderGraph? Can I create new `RenderGraph`?
@@ -57,12 +57,12 @@ Source\RenderPasses\test_name\test_name.h
 ```
    
 
-
-2. Sample Applications (`Samples`)
+***
+### 2. Sample Applications (`Samples`)
 - Renderer class is the bootstrapper for Falcor applications
 - inherit from it and override its protected methods which serve as the callback functions
-- ~no ModelViewer~ sample
-- `tools/make_new_sample_app.bat sample_application_name`
+- ~no ModelViewer sample~
+- `tools/make_new_sample_app.bat sample_application_name`, rebuild the solution, cmakelists.txt automatically updated
 
 
 ### diff. btw. mogwei and sample application
