@@ -43,7 +43,10 @@
 - Mogwai runs renderGraphs
   - Source/Falcor/RenderGraph? Can I create new `RenderGraph`?
   - `RenderGraph` is calling `renderpasses`
-- load script first: (ctrl+o) -> `\tests\image_tests\renderpasses\graphs` (renderpasses)
+- load script (renderpasses) first: (ctrl+o)  
+  - `scripts` 👍🏽 
+  - `\tests\image_tests\renderpasses\graphs` 👍🏽
+  - but `\tests\image_tests\renderpasses\!graphs` (test_) not working 👎🏽 , why?
 - load scene second: (ctrl+shift+o) -> `\media\Arcade\Arcade.pyscene`
 - create a new `renderpass` library: 
   1. cmd -> `make_new_render_pass.bat test_name`
