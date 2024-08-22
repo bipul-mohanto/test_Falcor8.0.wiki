@@ -1,0 +1,7 @@
+- Abstracting many common graphics operations, such as shader compilation, model loading, and scene rendering
+- DirectX Raytracing abstraction
+- Render Graph system
+- Python scripting
+- Common rendering effects such as shadows and post-processing effects
+- Unbiased path tracer
+- Integration of various RTX SDKs: DLSS, RTXGI, RTXDI, NRD
