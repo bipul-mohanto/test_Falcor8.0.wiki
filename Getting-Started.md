@@ -7,7 +7,7 @@
     |   |   └── ...
     |   ├── RenderGraph
     |   ├── Rendering
-    |   ├── RenderPasses 💯 
+    |   ├── RenderPasses 💯 (for what?)
     |   ├── Scene
     |   ├── Testing
     |   └── Utils
@@ -15,7 +15,7 @@
     |   ├── Extensions
     ├── plugins
     |   └── Importers
-    ├── RenderPasses 💯 
+    ├── RenderPasses 💯 💯 -> Follow this renderpass
     │   ├── PathTracer
     |   ├── WhittedRayTracer
     └── └── ...
@@ -31,7 +31,7 @@
         ├── ImageCompare
         └── RenderGraphEditor
 |
-├── scripts
+├── scripts 💯 💯  -> Follow this scripts
 ├── tools 🔢 
 ```
 
