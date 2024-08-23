@@ -30,6 +30,8 @@
 
 *** 
 ## BUILDING: CMAKE CLI 👍🏽 👍🏽 👍🏽 
+
+### Process 1
 1. Open the CMD and run `cmake --preset windows-vs2022`, I had some unexpected error with VS2017, therefore VS2019 or the latest recommended 
 ```
 // if use visual studio 2022
@@ -41,7 +43,12 @@
 3. visual studio: Open `Falcor\build\windows-vs2022\Falcor.sln`; visual studio code: `...`
 4. visual studio: Build the solution (two workflows: 1) Mogwei, 2) Samples); visual studio code: `...`
 
+### Process 2 (untested)
+1. bash script `./setup_vs2022.bat`
+2. [Important] Before build the project, please change all the in each .vsxproj file, otherwise the building process will fail. And there is a quick way of doing this: use vscode to open the folder Falcor\build\windows-vs2022\Source and search for <TreatWarningAsError>true and replace them all with <TreatWarningAsError>false. ([ref](https://github.com/yijie21/Falcor-7.0-Tutorial))
+3. `cmake --build build/windows-vs2022`
 
+***
 #### After Optional Library Added
 * See the `CMakeLists.txt` for missing (optional) libraries
   * optix: see previous  (4)
@@ -78,6 +85,9 @@
 - FALCOR_ENABLE_USD: ON
 + FALCOR_ENABLE_USD: ON
 ```
+### New Resources
+* [Falcor 7.0 Git](https://github.com/yijie21/Falcor-7.0-Tutorial)
+
 
 ### Old Resources (not recommended)
 * [Ray tracing gems ebook (2019)](https://library.oapen.org/bitstream/20.500.12657/22837/1/1007324.pdf)
