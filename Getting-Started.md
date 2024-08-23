@@ -38,7 +38,7 @@
 
 
 ## Two main workflows 
-### 1. Mogwai 
+### 1. Render Graphs (Mogwai) 
 - recommended workflow   
 - Mogwai runs renderGraphs
   - Source/Falcor/RenderGraph? Can I create new `RenderGraph`?
