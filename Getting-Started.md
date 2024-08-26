@@ -38,15 +38,11 @@
 
 
 
-# Two main workflows 
-### 1. Sample Applications (`Samples`)
-- Renderer class is the bootstrapper for Falcor applications
-- inherit from it and override its protected methods which serve as the callback functions
-- ~no ModelViewer sample~
-- `tools/make_new_sample_app.bat sample_application_name`, rebuild the solution, cmakelists.txt automatically updated
+# 2 main workflows 
 
 
-### 2. Render Graphs (Mogwai) 👍🏽 
+
+### 1. Render Graphs (Mogwai) 👍🏽 
 - recommended workflow   
 - Mogwai runs renderGraphs ( writing RenderGraphs in Python using `Pybind11`)
   - Source/Falcor/RenderGraph? Can I create new `RenderGraph`?
@@ -90,5 +86,13 @@ Source\RenderPasses\test_name\test_name.h
 * inputs and outputs are normally textures or buffers
 * Modularity and Reusability: designed to be modular
 ***
+
+### 2. Sample Applications (`Samples`)
+- Renderer class is the bootstrapper for Falcor applications
+- inherit from it and override its protected methods which serve as the callback functions
+- ~~no ModelViewer sample~~
+- `tools/make_new_sample_app.bat sample_application_name`, rebuild the solution, cmakelists.txt automatically updated
+
+
 
 ### diff. btw. mogwei and sample application?
