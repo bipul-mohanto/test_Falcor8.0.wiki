@@ -31,7 +31,7 @@
 *** 
 ## BUILDING: CMAKE CLI 👍🏽 👍🏽 👍🏽 
 
-### Process 1
+### Process 1 (MSVS)
 1. Open the CMD and run `cmake --preset windows-vs2022`, I had some unexpected error with VS2017, therefore VS2019 or the latest recommended 
 ```
 // if use visual studio 2022
@@ -43,10 +43,15 @@
 3. visual studio: Open `Falcor\build\windows-vs2022\Falcor.sln`; visual studio code: `...`
 4. visual studio: Build the solution (two workflows: 1) Mogwei, 2) Samples); visual studio code: `...`
 
-### Process 2 (untested)
+### Process 2 ((MSVS)untested)
 1. bash script `./setup_vs2022.bat`
 2. [Important] Before build the project, please change all the in each .vsxproj file, otherwise the building process will fail. And there is a quick way of doing this: use vscode to open the folder Falcor\build\windows-vs2022\Source and search for <TreatWarningAsError>true and replace them all with <TreatWarningAsError>false. ([ref](https://github.com/yijie21/Falcor-7.0-Tutorial))
 3. `cmake --build build/windows-vs2022`
+
+### Visual Studio code
+1. run `setup.bat`
+2. then `cmake --preset windows-ninja-msvc-d3d12`
+
 
 ***
 #### After Optional Library Added
