@@ -1,3 +1,4 @@
+### Framework structure
 ```bash
 ├── Source
     ├── Falcor
@@ -50,7 +51,7 @@
 - load scene second: (ctrl+shift+o) -> `\media\Arcade\Arcade.pyscene`
 - create a new `renderpass` library: 
   1. cmd -> `make_new_render_pass.bat test_name`
-  2. ~`Source/RenderPasses/CMakeLists.txt`, add `add_subdirectory(test_name)`~, `Source/RenderPasses/CMakeLists.txt` automatically updated, rebuild `Mogwai`, new renderpass will be visible
+  2. ~~`Source/RenderPasses/CMakeLists.txt`, add `add_subdirectory(test_name)`~~, `Source/RenderPasses/CMakeLists.txt` automatically updated, rebuild `Mogwai`, new renderpass will be visible
 
 ```
 Source\RenderPasses\test_name\CMakeLists.txt
