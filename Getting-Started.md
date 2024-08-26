@@ -94,5 +94,23 @@ Source\RenderPasses\test_name\test_name.h
 - `tools/make_new_sample_app.bat sample_application_name`, rebuild the solution, cmakelists.txt automatically updated
 
 
+#### 2.1. shaderToy
+*  Samples/ShaderToy project, the shader Samples/ShaderToy/Toy.ps.slang will be executed with the full-screen PixelShader pass
+* Several states are created in the OnLoad initialization process, but they are all unnecessary. The only process actually required in the initialization process is the following single line.
+```
+// Load shaders
+mpMainPass = FullScreenPass::create("Samples/ShaderToy/Toy.ps.slang");
+```
+* When drawing, onFrameRender simply sets the value of the Constant Buffer of the initialized mpMainPass and calls execute to draw.
+```
+mpMainPass["ToyCB"]["iResolution"] = float2(width, height);
+mpMainPass["ToyCB"]["iGlobalTime"] = (float)gpFramework->getGlobalClock().getTime();
+mpMainPass->execute(pRenderContext, pTargetFbo);
+```
+* In this way, using the FullScreenPass class makes it easy to build a full-screen PixelShader pass for use in post-processing, etc. In addition to FullScreenPass, Falcor also provides standard classes that call extremely basic Dispatch and Draw. T
+
 
 ### diff. btw. mogwei and sample application?
+
+### Resources
+- [JP blog](https://shikihuiku-github-io.translate.goog/post/falcor_getting_started/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en)
