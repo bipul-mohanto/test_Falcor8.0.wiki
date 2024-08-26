@@ -1,3 +1,4 @@
+- Handles both rasterization and ray tracing
 - Abstracting many common graphics operations, such as shader compilation, model loading, and scene rendering
 - DirectX Raytracing abstraction
 - Render Graph system
