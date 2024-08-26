@@ -10,3 +10,13 @@
 * supports both rasterization and ray tracing
   * reusing the same resources btw. raster and raytracing (deferred/G-buffer) is possible
 * Latest features: DLSS, RTXDI, NRD (denoiser), [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main)
+
+***
+### Questions
+* Should it be the same name, e.g., HelloDXR.cpp/.h/.rt.slang/.ps.slang?
+* There are two major points that need to be considered to **optimize renderpass** performance:
+  1. **PASS input**, that defines in the `.cpp` file
+  1. **PASS algorithm**, that defined in the `shader` file (`.slang`)
+- [ ] how to edit and load scene (what .pyscene ?), 
+- [ ] .fbx is working fine, but why .obj looks darker?
+
