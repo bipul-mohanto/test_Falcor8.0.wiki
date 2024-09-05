@@ -1,15 +1,14 @@
 - Handles both rasterization and ray tracing
-- Abstracting many common graphics operations, such as shader compilation, model loading, and scene rendering
-- DirectX Raytracing abstraction
+- DirectX Raytracing abstraction: Abstracts many common graphics operations, e.g., Unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
 - Render Graph system
 - Python scripting
-- Common rendering effects such as shadows and post-processing effects
-- Unbiased path tracer
 - Integration of various RTX SDKs: DLSS, RTXGI, RTXDI, NRD
 * Real-time open-source rendering framework (DXR and VKR abstraction layer), targeted for rapid prototyping
 * supports both rasterization and ray tracing
   * reusing the same resources btw. raster and raytracing (deferred/G-buffer) is possible
 * Latest features: DLSS, RTXDI, NRD (denoiser), [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main)
+
+* It is important to use version 3.2.1 because version 4.0 onwards do not support VR ([ref](https://link.springer.com/content/pdf/10.1007/978-3-031-79212-0_4?pdf=chapter+toc)). 
 
 ***
 ### Questions
