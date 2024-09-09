@@ -1,0 +1,5 @@
+- Falcor 4.1 (openvr support maybe not)
+- 3.2
+  - 3.2.2
+    - [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering)
+- [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
