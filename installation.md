@@ -1,5 +1,12 @@
 [Falcor Home](https://developer.nvidia.com/falcor), and [git](https://github.com/NVIDIAGameWorks/Falcor)
 
+```
+CMAKE_SYSTEM_VERSION="10.0.19041.0"
+CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.37.32822/bin/Hostx86/x64/cl.exe
+C compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.37.32822/bin/Hostx86/x64/cl.exe
+CUDA compiler - C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/nvcc.exe
+```
+
 ### Prerequisites (Compulsory)
   - Win10 v20H2 or newer
   - Visual Studio 2022 ~2019~
