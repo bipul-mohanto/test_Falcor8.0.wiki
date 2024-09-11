@@ -1,13 +1,14 @@
 ### Repos
 - Falcor 4.1 (openvr support maybe not)
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
-- [Falcor 3.2](https://github.com/NVIDIAGameWorks/Falcor/tree/f2b53b1bb9f8433f3c9e2570d2dc90dcd2440415): cannot clone 
+- [Falcor 3.2](https://github.com/NVIDIAGameWorks/Falcor/tree/f2b53b1bb9f8433f3c9e2570d2dc90dcd2440415): restricted to clone 
   - 3.2.2
     - [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering)
 ***
 ### Installation
 * Download and Install [Windows 10 SDK, version 1809 (10.0.17763.0)](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/)
-* Add the environment variable (not sure it is required after new `packman` from `Falcor 8.0`
+* From `Samples\Core\LearningWithEmbeddedPython\README.txt`, open `FalcorConfig.h` under `Falcor-3.2.1/Framework/Source` and modify `#define FALCOR_USE_PYTHON                   1`, from 0
+* Add the environment variable (not sure it is required after the new `packman` from `Falcor 8.0`
 ```
 FALCOR_PYTHON_PATH  C:\Users\local-admin\AppData\Local\Programs\Python\Python312
 FALCOR_PYBIND11_PATH C:\Users\local-admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\include\pybind11
