@@ -3,8 +3,12 @@
 - [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
 - [philcn](https://github.com/philcn/Falcor)
+- [ppenenko](https://github.com/ppenenko/Falcor)
 ### other
+- [5.2, restir-di, spatiotemporal importance resampling](https://github.com/karel-tomanec/Falcor-ReSTIR)
+- [4.1 spatiotemporal reprojection](https://github.com/SvenHinze/SpatioTemporalReprojection)
 - 4.0 OverVR(?, under develop, path tracer requires NVAPI) : https://github.com/virtuosgames/Falcor
+- [4.0 says openvr](https://github.com/XiaohanCui/Falcor)
 ***
 ### Installation
 * Download and Install [Windows 10 SDK, version 1809 (10.0.17763.0)](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/) 👍🏽 
