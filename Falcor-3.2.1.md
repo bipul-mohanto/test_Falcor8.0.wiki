@@ -1,7 +1,9 @@
 ### Repos (3.2)
-- [Falcor 3.2](https://github.com/NVIDIAGameWorks/Falcor/tree/f2b53b1bb9f8433f3c9e2570d2dc90dcd2440415): restricted to clone 
+- [original branch: Falcor 3.2](https://github.com/NVIDIAGameWorks/Falcor/tree/f2b53b1bb9f8433f3c9e2570d2dc90dcd2440415): restricted to clone 
 - [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
+- [philcn](https://github.com/philcn/Falcor)
+### other
 - 4.0 OverVR(?, under develop, path tracer requires NVAPI) : https://github.com/virtuosgames/Falcor
 ***
 ### Installation
