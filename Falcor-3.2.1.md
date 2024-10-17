@@ -26,9 +26,10 @@ packman(ERROR): Unable to download file from 'https://d4i3qtqj3r0z5.cloudfront.n
 * replace existing packman with any latest Falcor version 
 * run `packman update`
 * then `.\update_dependencies.bat` again
+```
 
 ```
-// log
+// LOG: delete later (bm)
 PS D:\Falcor-3.2.1> .\update_dependencies.bat
 Package 'openvr' at version '1.0.14' is missing from local storage.
 Downloading from https://d4i3qtqj3r0z5.cloudfront.net/openvr%401.0.14.7z (2.513 MiB)
