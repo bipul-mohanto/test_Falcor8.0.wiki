@@ -1,5 +1,5 @@
-- Handles both rasterization and ray tracing
-- DirectX Raytracing abstraction: Abstracts many common graphics operations, e.g., Unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
+- Handles rasterization, deferred rendering, ray tracing
+- DX Raytracing abstraction: abstracts many common graphics operations, e.g., Unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
 - Render Graph system
 - Python scripting
 - Integration of various RTX SDKs: DLSS, RTXGI, RTXDI, NRD
