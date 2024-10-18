@@ -168,7 +168,7 @@ Package successfully installed to C:\packman-repo\chk\pybind11\2.2.4
 ```
 
 ### Create a new example (under `Samples` folder)
-- .vcxproj: create `newProj`, add .h and .cpp
+- .vcxproj: create `newProj` (Visual C++ Empty Project), add .h and .cpp
 - Link to Falcor: 
   - right click -> open properties -> VC++ Directories -> Include Directories -> (add) `..\Framework\Source`
   - `FalcorSharedObjects.vcxproj` and `Falcor.vcxproj` as dependencies 
