@@ -169,10 +169,10 @@ Package successfully installed to C:\packman-repo\chk\pybind11\2.2.4
 
 ### Create a new example (under `Samples` folder)
 - .vcxproj: create `newProj` (Visual C++ Empty Project), add .h and .cpp
-- Link to Falcor: 
-  - right click -> open properties -> VC++ Directories -> Include Directories -> (add) `..\Framework\Source`
-  - `FalcorSharedObjects.vcxproj` and `Falcor.vcxproj` as dependencies 
-    - go: view -> other Windows -> Property Manager
-    - right click: `newProj` -> Add Existing Property Sheet -> track `Falcor.props` (under `Framework\Source`)
+- Link to Falcor: right click -> open properties -> VC++ Directories -> Include Directories -> (add) `..\Framework\Source`
+- `newProj` -> right click -> add reference -> (Projects) Falcor (select)
+- `FalcorSharedObjects.vcxproj` and `Falcor.vcxproj` as dependencies 
+  - go: view -> other Windows -> Property Manager
+  - right click: `newProj` -> Add Existing Property Sheet -> track `Falcor.props` (under `Framework\Source`)
 - Build using DebugD3D12 or ReleaseD3D12
 
