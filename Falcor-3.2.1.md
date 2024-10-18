@@ -1,6 +1,7 @@
 ### Repos (3.2.1 and 3.2.2)
 - [original branch: Falcor 3.2](https://github.com/NVIDIAGameWorks/Falcor/tree/f2b53b1bb9f8433f3c9e2570d2dc90dcd2440415): restricted to clone 
-- 3.2.2.-> [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 
+- 3.2.2.-> [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 👍🏽 
+  - need permission: https://github.com/cgthkoeln
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
 - [philcn](https://github.com/philcn/Falcor)
 - [ppenenko](https://github.com/ppenenko/Falcor)
