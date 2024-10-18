@@ -12,7 +12,7 @@
 ***
 ### Installation
 * Download and Install [Windows 10 SDK, version 1809 (10.0.17763.0)](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/) 👍🏽 
-* Setting Up Debug Layers 👍🏽 
+* Setting Up Debug Layers 👍🏽 , Falcor doesn’t support the DXR fallback layer __DX: debug vs Fallback layer?__
 * From `Samples\Core\LearningWithEmbeddedPython\README.txt`, open `FalcorConfig.h` under modify
 * Add the environment variable (not sure it is required after the new `packman` from `Falcor 8.0`
 ```
