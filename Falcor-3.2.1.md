@@ -1,6 +1,6 @@
-### Repos (3.2)
+### Repos (3.2.1 and 3.2.2)
 - [original branch: Falcor 3.2](https://github.com/NVIDIAGameWorks/Falcor/tree/f2b53b1bb9f8433f3c9e2570d2dc90dcd2440415): restricted to clone 
-- [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 
+- 3.2.2.-> [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
 - [philcn](https://github.com/philcn/Falcor)
 - [ppenenko](https://github.com/ppenenko/Falcor)
@@ -167,5 +167,11 @@ Output size: 1.702 MiB
 Package successfully installed to C:\packman-repo\chk\pybind11\2.2.4
 ```
 
-
+### Create a new example (under `Samples` folder)
+- .vcxproj: create `newProj`, add .h and .cpp
+- Link to Falcor: 
+  - right click -> open properties -> VC++ Directories -> Include Directories -> (add) `..\Framework\Source`
+  - `FalcorSharedObjects.vcxproj` and `Falcor.vcxproj` as dependencies 
+    - go: view -> other Windows -> Property Manager
+    - right click: `newProj` -> Add Existing Property Sheet -> track `Falcor.props` (under `Framework\Source`)
 
