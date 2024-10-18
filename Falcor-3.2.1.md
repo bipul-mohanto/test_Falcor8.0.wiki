@@ -174,4 +174,5 @@ Package successfully installed to C:\packman-repo\chk\pybind11\2.2.4
   - `FalcorSharedObjects.vcxproj` and `Falcor.vcxproj` as dependencies 
     - go: view -> other Windows -> Property Manager
     - right click: `newProj` -> Add Existing Property Sheet -> track `Falcor.props` (under `Framework\Source`)
+- Build using DebugD3D12 or ReleaseD3D12
 
