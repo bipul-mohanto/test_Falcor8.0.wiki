@@ -1,7 +1,7 @@
 ### Table of Contents
-- [Falcor 8.0](https://github.com/bipul-mohanto/FoveatedFalcor/wiki/Falcor-8.0)
+- [Falcor Framework](https://github.com/bipul-mohanto/test_Falcor8.0/wiki/Falcor-framework)
 - [Installation 6.0-8.0](https://github.com/bipul-mohanto/FoveatedFalcor/wiki/installation)
-- [Getting Started Program](https://github.com/bipul-mohanto/FoveatedFalcor/wiki/Getting-Started-to-Programming)
+- [Programming](https://github.com/bipul-mohanto/FoveatedFalcor/wiki/Getting-Started-to-Programming)
 - [Falcor 3.2.1](https://github.com/bipul-mohanto/FoveatedFalcor/wiki/Falcor-3.2.1)
 - [Python](https://github.com/bipul-mohanto/FoveatedFalcor/wiki/Falcor-In-Python)
 - [3rdParty & openxr](https://github.com/bipul-mohanto/FoveatedFalcor/wiki/3rdPartyLibraries-and-OpenXR)
