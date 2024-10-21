@@ -6,7 +6,7 @@
 - Integration of RTX SDKs (features): DLSS, [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main), RTXDI, NRD
 - Multi-GPU Support
 * P.S. OpenVR: version 3.2.1, version 4.0 onwards do not support VR ([ref](https://link.springer.com/content/pdf/10.1007/978-3-031-79212-0_4?pdf=chapter+toc)). 
-* Until Falcor 4.4, there was no `renderpass` and `rendergraph`
+* ~~Until Falcor 4.4, there was no `renderpass` and `rendergraph`~~
 
 ***
 ### Framework Structure
