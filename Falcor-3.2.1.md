@@ -3,7 +3,7 @@
 - 3.2.2.-> [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 👍🏽 
   - need permission: https://github.com/cgthkoeln
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
-- [philcn](https://github.com/philcn/Falcor)
+- [philcn](https://github.com/philcn/Falcor): no update other than 3.2.1
 - [ppenenko](https://github.com/ppenenko/Falcor)
 ### other
 - [5.2, restir-di, spatiotemporal importance resampling](https://github.com/karel-tomanec/Falcor-ReSTIR)
