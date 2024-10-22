@@ -4,8 +4,9 @@
   - need permission: https://github.com/cgthkoeln
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
 - [philcn](https://github.com/philcn/Falcor): no update other than 3.2.1
-- [ppenenko](https://github.com/ppenenko/Falcor)
-### other
+- [ppenenko](https://github.com/ppenenko/Falcor): no update other than 3.2.1
+
+### other imp repos
 - [5.2, restir-di, spatiotemporal importance resampling](https://github.com/karel-tomanec/Falcor-ReSTIR)
 - [4.1 spatiotemporal reprojection](https://github.com/SvenHinze/SpatioTemporalReprojection)
 - 4.0 OverVR(?, under develop, path tracer requires NVAPI) : https://github.com/virtuosgames/Falcor
