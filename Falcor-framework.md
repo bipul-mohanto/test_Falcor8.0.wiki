@@ -1,12 +1,12 @@
 * Real-time open-source rendering framework (DXR and VKR abstraction layer), targeted for rapid prototyping for researchers 
 - Rasterization, deferred (G-buffer) rendering, ray tracing genre
 - DXR abstraction: abstracts many common graphics operations, e.g., Unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
-- __Render Graph system__
+- __Render Graph system__ -> render pass
+- __Scene Graph__: Handles scene objects, including geometry, materials, cameras, lights, and more
 - __Python scripting__
-- Integration of RTX SDKs (features): DLSS, [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main), RTXDI, NRD
-- Multi-GPU Support
+- The Latest version (mainly): RTX SDKs: DLSS, [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main), RTXDI, NRD (how to push on Falcor old version?)
+- Multi-GPU Support (How?)
 * P.S. OpenVR: version 3.2.1, version 4.0 onwards do not support VR ([ref](https://link.springer.com/content/pdf/10.1007/978-3-031-79212-0_4?pdf=chapter+toc)). 
-* ~~Until Falcor 4.4, there was no `renderpass` and `rendergraph`~~
 
 ***
 ### Framework Structure
@@ -51,14 +51,14 @@
 # Two Main workflows (Falcor 8.0) 
 
 
-### [Render graph](https://logins.github.io/graphics/2021/05/31/RenderGraphs.html#available-direct3d-tools): Theoretical Aspect
-- render scripts (creating `render graphs`, high-level scripting of Mogwai) 
+### [Render Graphs](https://logins.github.io/graphics/2021/05/31/RenderGraphs.html#available-direct3d-tools): Theoretical Aspect
+- render scripts (creating `render graph system`, high-level scripting of Mogwai) 
 * Definitions 
-  - Render Graph is formed from a number of components called `render passe` [ref.](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/tutorials/02-implementing-a-render-pass.md)
+  - Render Graph is formed from several components called `render passe` [ref.](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/tutorials/02-implementing-a-render-pass.md)
   - The sequence in which render passes are executed is critical because each `pass` often depends on the output of previous passes. This sequence is typically organized in a `directed acyclic graph (DAG)` known as a `Render Graph`.
   *  `Nodes` represent individual `render passes`. `Edges` (dependencies) represent dependencies between passes, indicating the flow of data from the output of one pass to the input of another.
 
-* The render graph ensures that passes are executed in the correct order, respecting dependencies. For example, a lighting pass cannot run until the geometry pass has generated the necessary depth and color buffers.
+* The render graph ensures that passes are executed in the correct order, respecting dependencies. e.g., a `light` pass cannot run until the geometry pass has generated the necessary depth and color buffers. Therefore, render graph is central to defining the rendering pipeline.
 
 
 #### renderpass/ pass
