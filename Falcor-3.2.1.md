@@ -3,6 +3,7 @@
 - 3.2.2.-> [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 👍🏽 
   - need permission: https://github.com/cgthkoeln
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
+  - [Vinícius da Silva](https://dsilvavinicius.github.io/)
 - [philcn](https://github.com/philcn/Falcor): no update other than 3.2.1
 - [ppenenko](https://github.com/ppenenko/Falcor): no update other than 3.2.1
 
