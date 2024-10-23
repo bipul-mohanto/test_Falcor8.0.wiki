@@ -14,10 +14,12 @@
 - [4.0 says openvr](https://github.com/XiaohanCui/Falcor)
 ***
 ### Installation
-* Download and Install [Windows 10 SDK, version 1809 (10.0.17763.0)](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/) 👍🏽 
-* Setting Up Debug Layers 👍🏽 , Falcor doesn’t support the DXR fallback layer __DX: debug vs Fallback layer?__
-* From `Samples\Core\LearningWithEmbeddedPython\README.txt`, open `FalcorConfig.h` under modify
-* Add the environment variable (not sure it is required after the new `packman` from `Falcor 8.0`
+* Download & Install [Windows 10 SDK, v1809 (10.0.17763.0)](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/) 👍🏽 
+* Setting Up Debug Layers 👍🏽 Falcor doesn’t support the DXR fallback layer
+  - __DX: debug vs Fallback layer?__
+* From `Samples\Core\LearningWithEmbeddedPython\README.txt`
+  - open `FalcorConfig.h` and modify
+* Add environment variable: (not sure it is required after the new `packman` from `Falcor 8.0`
 ```
 FALCOR_PYTHON_PATH  C:\Users\local-admin\AppData\Local\Programs\Python\Python312
 FALCOR_PYBIND11_PATH C:\Users\local-admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\include\pybind11
