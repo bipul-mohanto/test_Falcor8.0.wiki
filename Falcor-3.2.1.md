@@ -23,13 +23,16 @@ FALCOR_PYTHON_PATH  C:\Users\local-admin\AppData\Local\Programs\Python\Python312
 FALCOR_PYBIND11_PATH C:\Users\local-admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\include\pybind11
 ```
 * If error while running `.\update_dependencies.bat`
-```Processing project file 'D:\Falcor-3.2.1\dependencies.xml'
+```
+Processing project file 'D:\Falcor-3.2.1\dependencies.xml'
 Package 'dxcompiler' at version '10.0.17763.0' is missing from local storage.
-packman(ERROR): Unable to download file from 'https://d4i3qtqj3r0z5.cloudfront.net/dxcompiler%4010.0.17763.0' (server returned 403)```
+packman(ERROR): Unable to download file from 'https://d4i3qtqj3r0z5.cloudfront.net/dxcompiler%4010.0.17763.0' (server returned 403)
+```
+
 * replace existing packman with any latest Falcor version 
 * run `packman update`
 * then `.\update_dependencies.bat` again
-```
+
 
 ```
 // LOG: delete later (bm)
