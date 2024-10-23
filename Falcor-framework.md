@@ -116,9 +116,11 @@ mpMainPass->execute(pRenderContext, pTargetFbo);
 
 ### diff. btw. mogwei and sample application?
 
-### Resources
+### More Latest and Useful Resources
 - [JP blog](https://shikihuiku-github-io.translate.goog/post/falcor_getting_started/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en)
 - [JP blog](https://blog-udemegane-net.translate.goog/p/nvidia-falcor%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%A8writing-shader%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AE%E5%AE%9F%E8%A3%85/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en)
+- [Falcor 4.0 Development Snapshot](https://portrait.gitee.com/arthurduan/Falcor#shaders), use for 3.2.1 👍🏽 
+
 
 ***
 ### Questions
@@ -126,5 +128,5 @@ mpMainPass->execute(pRenderContext, pTargetFbo);
   1. **PASS input**, that defines in the `.cpp` file
   1. **PASS algorithm**, that defined in the `shader` file (`.slang`)
 * how to edit and load scene (.pyscene ?), 
-- [ ] .fbx is working fine, but why `.obj` look darker?
+- [ ] .fbx is working fine, but why `.obj` look darker, why?
 
