@@ -1,8 +1,9 @@
 ### slang
-* an extension of HLSL ([ref](https://blog-udemegane-net.translate.goog/p/nvidia-falcor%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%A8writing-shader%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AE%E5%AE%9F%E8%A3%85/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en))
+* extension of HLSL ([ref](https://blog-udemegane-net.translate.goog/p/nvidia-falcor%E3%81%AE%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%A8writing-shader%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%E3%81%AE%E5%AE%9F%E8%A3%85/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en))
+* co-developed with `path tracing research`, shader specialization  
+* designed for modern real-time rendering system
 * production process (omniverse)
-* co-developed with path tracing research, shader specialization  
-* APIs: VK, D3D12, D3D11, CUDA, OptiX
+* APIs: VK, D3D12, D3D11, CUDA, OptiX (experimental)
 
 #### Shader Files 
   * shader files should have a `.slang`, `.slangh`, `.hlsl`, or `.hlsli` extension
