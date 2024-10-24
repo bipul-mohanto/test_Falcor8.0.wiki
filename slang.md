@@ -15,6 +15,7 @@
 ### Resources
 * https://github.com/shader-slang/slang
 * https://www.youtube.com/watch?v=DUOn9ek0bdI&ab_channel=Shader-Slang
-* [syntax highlighter](https://github.com/shader-slang/slang-vs-extension
-): vs2022 17.8 or later
+* official slang syntax highlighter: https://marketplace.visualstudio.com/items?itemName=shader-slang.slang-vs-extension
+  * unofficial [syntax highlighter](https://github.com/shader-slang/slang-vs-extension
+): vs2022 17.8 or later (do not use)
 
