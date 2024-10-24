@@ -32,8 +32,15 @@
 * Python: `Samples\Core\LearningWithEmbeddedPython\README.txt`
   * Add environment variable: (not sure it is required after the new `packman` from `Falcor 8.0`)
 ```
-FALCOR_PYTHON_PATH  C:\Users\local-admin\AppData\Local\Programs\Python\Python312
-FALCOR_PYBIND11_PATH C:\Users\local-admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\include\pybind11
+FALCOR_PYTHON_PATH  
+C:\Users\local-admin\AppData\Local\Programs\Python\Python312
+was: C:\packman-repo\chk\pybind11\2.2.4\include\pybind11
+nw: D:\ray-vr\falcor\Framework\Externals\pybind11\include\pybind11
+
+FALCOR_PYBIND11_PATH 
+C:\Users\local-admin\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\include\pybind11
+was: C:\packman-repo\python\3.10.5-1-windows-x86_64 
+nw: D:\ray-vr\falcor\Framework\Externals\Python
 ```
 * run `.\update_dependencies.bat` 👍🏽  
   * If error: 
