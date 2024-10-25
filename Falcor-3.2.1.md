@@ -54,7 +54,7 @@ packman(ERROR): Unable to download file from 'https://d4i3qtqj3r0z5.cloudfront.n
   * then `.\update_dependencies.bat` again
 
 ### Create a new example (e.g., under `Samples` folder)
-1. .vcxproj: create `newProj` (Visual C++ Empty Project)-> add `.h and .cpp`
+1. `.vcxproj`: create `newProj` (Visual C++ Empty Project)-> add `.h and .cpp`
 1. Link to Falcor: right click -> open properties -> VC++ Directories -> Include Directories -> (add) `..\Framework\Source`
 1. `FalcorSharedObjects.vcxproj` and `Falcor.vcxproj` as dependencies 
    - go: view -> other Windows -> Property Manager
@@ -63,7 +63,7 @@ packman(ERROR): Unable to download file from 'https://d4i3qtqj3r0z5.cloudfront.n
 1. project properties -> Linker -> System -> SubSystem -> Change to `Windows (/SUBSYSTEM:WINDOWS)` (while `WinMain()` is used)
    - if `main()` then subsystem = `Console`
 1. (if needed) Configuration Type: General -> Configuration Type -> `Application (.exe)`
-1. (if needed) Properties -> Linked -> Input -> add (`FalcorSharedObjects.lib`)
+1. (if needed) Properties -> Linker -> Input -> add (`FalcorSharedObjects.lib`)
 1. Build using DebugD3D12 or ReleaseD3D12
 
 
