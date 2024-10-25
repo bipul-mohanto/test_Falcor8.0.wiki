@@ -62,6 +62,7 @@ packman(ERROR): Unable to download file from 'https://d4i3qtqj3r0z5.cloudfront.n
 1. `newProj` -> right click -> add reference -> (Projects) Falcor (select)
 1. project properties -> Linker -> System -> SubSystem -> Change to `Windows (/SUBSYSTEM:WINDOWS)` (while `WinMain()` is used)
    - if `main()` then subsystem = `Console`
+   - probably, `MSVCRT.lib (exe_main.obj)` error linked to this selection
 1. (if needed) Configuration Type: General -> Configuration Type -> `Application (.exe)`
 1. (if needed) Properties -> Linker -> Input -> add (`FalcorSharedObjects.lib`)
 1. Build using DebugD3D12 or ReleaseD3D12
