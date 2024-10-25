@@ -98,9 +98,10 @@ CUDA compiler - C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/nvc
 + FALCOR_ENABLE_USD: ON
 ```
 
-### Old Resources (not recommended)
+### Old Resources (not recommended but interesting to study)
 * [Ray tracing gems ebook (2019)](https://library.oapen.org/bitstream/20.500.12657/22837/1/1007324.pdf)
 * [OlD: Chris Wyman: Falcor 3.1.0 Tutorial Series: code does not work, but documentation is good](http://cwyman.org/code/dxrTutors/dxr_tutors.md.html) 👍🏽 
   * [ACM SIGGRAPH 2018](http://intro-to-dxr.cwyman.org/)
+  - [archived git repo](https://github.com/NVIDIAGameWorks/GettingStartedWithRTXRayTracing)
 
 
