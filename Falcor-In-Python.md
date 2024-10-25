@@ -6,3 +6,7 @@
 # Enable/disable using system Python distribution. This requires Python 3.7 to be available.
 set(FALCOR_USE_SYSTEM_PYTHON ON CACHE BOOL "Use system Python distribution") #OFF
 ```
+
+
+### Resources
+* https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/falcor-in-python.md
