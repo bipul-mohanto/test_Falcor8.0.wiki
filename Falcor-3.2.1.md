@@ -21,9 +21,9 @@
 - [JP](https://shikihuiku-github-io.translate.goog/post/falcor_getting_started/?_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=en)
 - [Falcor 4.0 Development Snapshot](https://portrait.gitee.com/arthurduan/Falcor#shaders), use for 3.2.1 👍🏽 
 - [Falcor 7.0 Git](https://github.com/yijie21/Falcor-7.0-Tutorial)
+- [Falcor 4.0 some instructions](https://portrait.gitee.com/arthurduan/Falcor#shaders)
+
 ***
-
-
 ### Installation
 * Download & Install [Windows 10 SDK, v1809 (10.0.17763.0)](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive/) 👍🏽 
 * Setting Up Debug Layers, Falcor doesn’t support the DXR fallback layer
