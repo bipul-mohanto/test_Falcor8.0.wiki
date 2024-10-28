@@ -53,7 +53,7 @@ packman(ERROR): Unable to download file from 'https://d4i3qtqj3r0z5.cloudfront.n
   * then run `packman update`
   * then `.\update_dependencies.bat` again
 
-### Create a new example (e.g., under `Samples` folder)
+# Create a new project (e.g., under `Samples` folder)
 1. `.vcxproj`: create `newProj` (Visual C++ Empty Project)-> add `.h and .cpp`
 1. Link to Falcor: right click -> open properties -> VC++ Directories -> Include Directories -> (add) `..\Framework\Source`
 1. `FalcorSharedObjects.vcxproj` and `Falcor.vcxproj` as dependencies 
