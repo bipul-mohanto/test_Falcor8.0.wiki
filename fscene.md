@@ -1,4 +1,4 @@
-`.fscene` files (`.json` file format) can potentially contain that data:
+`.fscene` files (`.json` file format) is a model file in format supported by `Assimp` can be loaded. It can potentially contain that data:
 
 * mesh data, their materials, and animations
 * light source data
