@@ -7,6 +7,8 @@
 * animation paths (for cameras, for example)
 * Scene hierarchy
 
+- `Falcor 4.0 Preview` Falcor scene files (.fscene) are deprecated. Cameras, lights, and animations can now be loaded from model files ((ref)[https://github.com/NVIDIAGameWorks/Falcor/releases?page=2]).
+- 4.3
 
 ### Fbx with .fscene
 - blender python script?
