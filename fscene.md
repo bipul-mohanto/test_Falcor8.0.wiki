@@ -3,7 +3,7 @@
 ### Scene Description
  a flat, non-hierarchical representation that lists the elements within a scene (models, lights, materials, cameras, etc.) along with their properties, without enforcing a hierarchical or relational structure. Scene descriptions are more about providing a list of items with attributes and less about managing how they relate to one another (ai)
 
-> if scene description is so simple then why USD: https://openusd.org/docs/ is so popular instead of scenegraph? what are the popular formats of scene descriptor? 
+> if scene description is so simple then why USD: https://openusd.org/docs/, OpenUSD are so popular instead of scenegraph? what are the popular formats of scene descriptor? 
 
 (ai: doubt about the table).
 <img width="973" alt="scene_des" src="https://github.com/user-attachments/assets/80477aff-713a-43cb-8d50-9f25d9d87fd6">
