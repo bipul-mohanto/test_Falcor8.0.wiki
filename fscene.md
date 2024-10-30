@@ -1,3 +1,6 @@
+- [Scene Graph](https://github.com/bipul-mohanto/fovtix/wiki/scene-and-render-graph)
+
+
 `.fscene` files (`.json` file format) is a model file in format supported by `Assimp` can be loaded. It can potentially contain that data:
 
 * mesh data, their materials, and animations
