@@ -1,7 +1,7 @@
 - [Scene Graph](https://github.com/bipul-mohanto/fovtix/wiki/scene-and-render-graph)
 
-
-`.fscene` files (`.json` file format) is a model file in format supported by `Assimp` can be loaded. It can potentially contain that data:
+### fscene
+`.fscene` files (`.json` file format) is a model file in a format supported by `assimp`. It can potentially contain the data below. However, the format doesn’t have an explicit hierarchical structure, like nested nodes (e.g., a parent model with child components). Instead, it’s a flat, JSON-based format without strict parent-child relationships, making it closer to a `scene description` rather than a fully featured hierarchical scene graph (ai).
 
 * mesh data, their materials, and animations
 * light source data
