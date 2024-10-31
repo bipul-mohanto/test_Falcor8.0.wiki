@@ -22,6 +22,8 @@
 - [Falcor 4.0 Development Snapshot](https://portrait.gitee.com/arthurduan/Falcor#shaders), use for 3.2.1 👍🏽 
 - [Falcor 7.0 Git](https://github.com/yijie21/Falcor-7.0-Tutorial)
 - [Falcor 4.0 some instructions](https://portrait.gitee.com/arthurduan/Falcor#shaders)
+- ReSTIR
+  - [3.1.0: Reservoir-based SpatioTemporal Importance Resampling](https://github.com/lindayukeyi/ReSTIR_DX12)
 
 ***
 ### Installation
