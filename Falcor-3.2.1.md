@@ -1,6 +1,6 @@
 ### Repos (3.2.1)
 - [Original Falcor 3.2 branch](https://github.com/NVIDIAGameWorks/Falcor/tree/f2b53b1bb9f8433f3c9e2570d2dc90dcd2440415), Restricted to clone `git clone --recursive -b f2b53b1 https://github.com/NVIDIAGameWorks/Falcor.git`. zip is the only option
-  - RELEASE: Jan 30, 2019 
+  - RELEASE: Jan 30, 2019, slang 0.11.21
 - 3.2.1.-> [AcceleratedStereoscopicRendering](https://github.com/cgthkoeln/AcceleratedStereoscopicRendering) 👍🏽 👍🏽 
   - need permission: https://github.com/cgthkoeln
 - [ray-vr: 3.2.1](https://github.com/dsilvavinicius/ray-vr)
