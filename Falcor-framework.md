@@ -1,6 +1,8 @@
-* Real-time open-source rendering framework (DXR and VKR abstraction layer), targeted for rapid prototyping for researchers 
-- Rasterization, deferred (G-buffer) rendering, ray tracing genre
+* Real-time open-source rendering framework 
+  - DXR, VKR abstraction layer
 - DXR abstraction: abstracts many common graphics operations, e.g., Unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
+  - targeted: rapid prototyping for researchers 
+  - Rasterization, deferred (G-buffer), ray tracing genre
 - __Render Graph system__ -> render pass
 - __Scene Graph__: Handles scene objects, including geometry, materials, cameras, lights, and more
 - __Python scripting__
