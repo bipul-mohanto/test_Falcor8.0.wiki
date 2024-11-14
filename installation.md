@@ -37,16 +37,10 @@ CUDA compiler - C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/nvc
 ## BUILDING Falcor 02: CMAKE CLI 👍🏽 
 
 ### MSVS: Process 1 
-1. Open the CMD and run `cmake --preset windows-vs2022`, I had some unexpected error with VS2017, therefore VS2019 or the latest recommended 
-```
-// if use visual studio 2022
-  "windows-vs2022"           - Windows VS2022
-// if use visual studio code
-  "windows-ninja-msvc"       - Windows Ninja/MSVC
-```
-2. visual studio: Run `setup_vs2022.bat`
-3. visual studio: Open `Falcor\build\windows-vs2022\Falcor.sln`
-4. visual studio: Build the solution (two workflows: 1) Mogwei, 2) Samples)
+1. Open the `cmd` and run `cmake --preset windows-vs2022`, I had some unexpected error with VS2017, therefore VS2019 or the latest recommended 
+2. Run `setup_vs2022.bat`
+3. Open `Falcor\build\windows-vs2022\Falcor.sln`
+4. Build the solution (two workflows: 1. Mogwei, 2. Samples)
 
 ### MSVS: Process 2 (untested)
 1. bash script `./setup_vs2022.bat`
