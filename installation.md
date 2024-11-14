@@ -30,7 +30,8 @@ CUDA compiler - C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/nvc
      - create include folder and add the files, except the internal folder
 1. MDL_SDK: download the zip file, unzip, rename `mdl-sdk` and paste in `packman`   
 1. Microsoft DirectX 12 Agility SDK -- `packman/agility-sdk`
-1. CUDA support ~(`C:\Falcor\Source\Samples\CudaInterop\README.md`)~ 
+1. CUDA support: `cmake -DCMAKE_CUDA_ARCHITECTURES=native --preset windows-vs2022`
+   - `Falcor 8.0: FALCOR_HAS_CUDA: OFF`
 
 ## BUILDING Falcor 01: CMAKE GUI is not recommended 👎🏽
 
