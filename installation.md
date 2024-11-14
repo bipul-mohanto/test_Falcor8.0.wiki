@@ -44,9 +44,9 @@ CUDA compiler - C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/nvc
 // if use visual studio code
   "windows-ninja-msvc"       - Windows Ninja/MSVC
 ```
-2. visual studio: Run `setup_vs2022.bat`; visual studio code: `setup.bat`
-3. visual studio: Open `Falcor\build\windows-vs2022\Falcor.sln`; visual studio code: `...`
-4. visual studio: Build the solution (two workflows: 1) Mogwei, 2) Samples); visual studio code: `...`
+2. visual studio: Run `setup_vs2022.bat`
+3. visual studio: Open `Falcor\build\windows-vs2022\Falcor.sln`
+4. visual studio: Build the solution (two workflows: 1) Mogwei, 2) Samples)
 
 ### MSVS: Process 2 (untested)
 1. bash script `./setup_vs2022.bat`
