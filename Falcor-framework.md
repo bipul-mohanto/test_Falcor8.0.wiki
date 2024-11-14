@@ -110,17 +110,3 @@ mpMainPass["ToyCB"]["iGlobalTime"] = (float)gpFramework->getGlobalClock().getTim
 mpMainPass->execute(pRenderContext, pTargetFbo);
 ```
 * In this way, using the FullScreenPass class makes it easy to build a full-screen PixelShader pass for use in post-processing, etc. In addition to FullScreenPass, Falcor also provides standard classes that call extremely basic Dispatch and Draw. T
-
-
-### diff. btw. mogwei and sample application?
-
-
-
-***
-### Questions
-* two major points need to be considered to **optimize renderpass** performance:
-  1. **PASS input**, that defines in the `.cpp` file
-  1. **PASS algorithm**, that defined in the `shader` file (`.slang`)
-* how to edit and load scene (.pyscene ?), 
-- [ ] .fbx is working fine, but why `.obj` look darker, why?
-
