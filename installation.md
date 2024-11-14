@@ -1,4 +1,3 @@
-[Falcor Home](https://developer.nvidia.com/falcor), and [git](https://github.com/NVIDIAGameWorks/Falcor)
 
 ```
 CMAKE_SYSTEM_VERSION="10.0.19041.0"
