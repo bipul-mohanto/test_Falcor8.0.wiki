@@ -1,15 +1,12 @@
 * Real-time open-source rendering framework 
-  - DXR, VKR abstraction layer
-- DXR abstraction: abstracts many common graphics operations, e.g., Unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
-  - targeted: rapid prototyping for researchers 
-  - Rasterization, deferred (G-buffer), ray tracing genre
-- __Render Graph system__ -> render pass
-- __Scene Graph__: Handles scene objects, including geometry, materials, cameras, lights, and more
-- __Python scripting__
-- The Latest version (mainly): RTX SDKs: DLSS, [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main), RTXDI, NRD (how to push on Falcor old version?)
-- Multi-GPU Support (How?)
-* P.S. OpenVR: version 3.2.1, version 4.0 onwards do not support VR ([ref](https://link.springer.com/content/pdf/10.1007/978-3-031-79212-0_4?pdf=chapter+toc)). 
+- DXR, VKR abstraction layer: abstracts many common graphics operations, e.g., unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
+- targeted: rapid prototyping for researchers 
+- Rasterization, deferred (G-buffer), ray tracing genre
+- __Python scripting__ (?)
+- The Latest: (RTX SDKs) DLSS, [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main), RTXDI, NRD
+- Multi-GPU Support (?)
 
+> P.S. OpenVR: version 3.2.1, version 4.0 onwards do not support VR ([ref](https://link.springer.com/content/pdf/10.1007/978-3-031-79212-0_4?pdf=chapter+toc)). 
 ***
 ### Framework Structure
 ```bash
@@ -49,36 +46,28 @@
 ├── scripts 💯 💯  -> Follow this scripts
 ├── tools 🔢 
 ```
+## Two Main workflows (Falcor 8.0) 
 
-# Two Main workflows (Falcor 8.0) 
 
+- __Scene Graph__: Handles scene objects, including geometry, materials, cameras, lights, and more
 
-### [Render Graphs](https://logins.github.io/graphics/2021/05/31/RenderGraphs.html#available-direct3d-tools): Theoretical Aspect
+### [Render Graph](https://logins.github.io/graphics/2021/05/31/RenderGraphs.html#available-direct3d-tools) (theory)
 - render scripts (creating `render graph system`, high-level scripting of Mogwai) 
-* Definitions 
-  - Render Graph is formed from several components called `render passe` [ref.](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/tutorials/02-implementing-a-render-pass.md)
-  - The sequence in which render passes are executed is critical because each `pass` often depends on the output of previous passes. This sequence is typically organized in a `directed acyclic graph (DAG)` known as a `Render Graph`.
-  *  `Nodes` represent individual `render passes`. `Edges` (dependencies) represent dependencies between passes, indicating the flow of data from the output of one pass to the input of another.
-
-* The render graph ensures that passes are executed in the correct order, respecting dependencies. e.g., a `light` pass cannot run until the geometry pass has generated the necessary depth and color buffers. Therefore, render graph is central to defining the rendering pipeline.
-
+- Render Graph is formed from several components called `render passe` [ref.](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/tutorials/02-implementing-a-render-pass.md)
+- The sequence in which render passes are executed is critical because each `pass` often depends on the output of previous passes. This sequence is typically organized in a `directed acyclic graph (DAG)`, aka. `Render Graph`. The render graph ensures that passes are executed in the correct order, respecting dependencies. e.g., a `light` pass cannot run until the geometry pass has generated the necessary depth and color buffers. Therefore, render graph is central to defining the rendering pipeline.
+  *  `Nodes` represent individual `render passes`. `Edges` (dependencies) represent dependencies between passes, indicating the flow of data from one pass's output to another's input.
 
 #### Renderpass/ pass
-- modular unit of rendering logic in rendering pipeline, typically designed as a `class` that handles a specific stage or `function` within the rendering process, e.g., geometry buffering, GI, shadow mapping, shading, lighting, post-processing effects like blurring, tone mapping, or any other operation that manipulates the image or scene data before it is output to the screen.
-* Modularity and Reusability are the main purposes. Developers can write renderpass to expand it (Falcor). 
-  * Every [renderpass](https://www.programmersought.com/article/99568148034/) 
-    * ~(**Falcor 4.4 does not have renderpass!**) includes:~
+- A modular unit of rendering logic in a rendering pipeline, typically designed as a `class` that handles a specific stage or `function` within the rendering process, e.g., geometry buffering, GI, shadow mapping, shading, lighting, post-processing effects like blurring, tone mapping, or any other operation that manipulates the image or scene data before it is output to the screen.
+* Modularity and reusability are the main purposes. Developers can write renderpass to expand it (Falcor). 
+  * ~(**Falcor 4.4 does not have renderpass!**) includes:~
 * inputs and outputs are normally textures/ buffers
 
 
-### 1. Render Graphs (Mogwai) 👍🏽 recommended (practical aspect)
-- Mogwai runs renderGraphs (in Python using `Pybind11`)
-  - __Source/Falcor/RenderGraph? Can I create new `RenderGraph`?__
-  - `RenderGraph` contains `renderpasse`
-- load script (renderpasses) first: (ctrl+O)  
+### 1. Render Graphs (Mogwai) 👍🏽 Practice
+- Mogwai runs render graphs (in Python using `Pybind11`)
+- load script (render passes) first: (ctrl+O)  
   - `scripts` 👍🏽 
-  - `\tests\image_tests\renderpasses\graphs` 👍🏽
-  - but `\tests\image_tests\renderpasses\!graphs` (test_) not working 👎🏽 , why?
 - load scene second: (ctrl+shift+O) -> `\media\Arcade\Arcade.pyscene`
 - create a new `renderpass` library: 
   1. cmd -> `make_new_render_pass.bat test_name`
@@ -91,12 +80,11 @@ Source\RenderPasses\test_name\test_name.h
 ```
    
 
-### 2. Sample Applications (`Samples`)
+### 2. Sample Applications (`Samples`) 👎🏽 
 - Renderer class is the bootstrapper for Falcor applications
 - inherit from it and override its protected methods which serve as the callback functions
 - ~~no ModelViewer sample~~
 - `tools/make_new_sample_app.bat sample_application_name`, rebuild the solution, cmakelists.txt automatically updated
-
 
 #### 2.1. shaderToy
 *  Samples/ShaderToy project, the shader Samples/ShaderToy/Toy.ps.slang will be executed with the full-screen PixelShader pass
