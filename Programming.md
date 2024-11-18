@@ -1,2 +1,3 @@
-- tools -> make_new_render_pass.bat name
-- Falcor/Source/RenderPasses
+- Creation: `tools -> make_new_render_pass.bat nameRenderPass`
+- Location: Falcor/Source/RenderPasses
+  - Compiled as shared libraries (plugins)
