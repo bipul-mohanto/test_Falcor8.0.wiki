@@ -30,9 +30,8 @@ CUDA compiler - C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/nvc
      - create include folder and add the files, except the internal folder
 1. MDL_SDK: download the zip file, unzip, rename `mdl-sdk` and paste in `packman`   
 1. Microsoft DirectX 12 Agility SDK -- `packman/agility-sdk`
-1. CUDA support: `cmake -DCMAKE_CUDA_ARCHITECTURES=native --preset windows-vs2022`
-   - `Falcor 8.0: FALCOR_HAS_CUDA: OFF`
-   - https://stackoverflow.com/questions/56636714/cuda-compile-problems-on-windows-cmake-error-no-cuda-toolset-found/77085810#77085810
+1. CUDA support: (no need) `cmake -DCMAKE_CUDA_ARCHITECTURES=native --preset windows-vs2022`
+
 
 ## BUILDING Falcor 01: CMAKE GUI is not recommended 👎🏽
 
@@ -99,3 +98,17 @@ CUDA compiler - C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.1/bin/nvc
   - [archived git repo](https://github.com/NVIDIAGameWorks/GettingStartedWithRTXRayTracing)
 
 
+### Troubleshooting
+1. cuda compiler
+- `Falcor 8.0: FALCOR_HAS_CUDA: OFF`
+- copy files `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v12.5\extras\visual_studio_integration\MSBuildExtensions` to `C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations` or any other version MSVS, this [stack](https://stackoverflow.com/questions/56636714/cuda-compile-problems-on-windows-cmake-error-no-cuda-toolset-found/77085810#77085810)
+
+2. 
+```
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+```
