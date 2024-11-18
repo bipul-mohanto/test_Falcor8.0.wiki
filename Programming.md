@@ -1,0 +1,2 @@
+- tools -> make_new_render_pass.bat name
+- Falcor/Source/RenderPasses
