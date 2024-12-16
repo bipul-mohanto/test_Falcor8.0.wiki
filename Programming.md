@@ -6,7 +6,7 @@
 
 1. Run: `tools -> make_new_render_pass.bat nameRenderPass` ( will create `nameRenderPass.h, nameRenderPass,cpp, CMakeLists.txt`
    - Location: `Falcor/Source/RenderPasses` (Compiled as shared libraries (plugins))
-   - create a shader, e.g., `simpleShader.3d.slang` and add to `CMakeLists` (more see[cmake function](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/development/cmake.md))
+   - create a shader, e.g., `simpleShader.3d.slang` and add to `CMakeLists` (more see [cmake function](https://github.com/NVIDIAGameWorks/Falcor/blob/master/docs/development/cmake.md))
 2. [Yijie Deng](https://github.com/yijie21/Falcor-7.0-Tutorial?tab=readme-ov-file) mentioned edit `.vcxproj` like this:
 ```diff
 - <TreatWarningAsError>true</TreatWarningAsError>
