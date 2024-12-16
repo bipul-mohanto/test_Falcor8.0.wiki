@@ -11,7 +11,7 @@
 
 
 ### Resources
-* [](https://github.com/yijie21/Falcor-7.0-Tutorial?tab=readme-ov-file)
+* [Yijie Deng](https://github.com/yijie21/Falcor-7.0-Tutorial?tab=readme-ov-file)
 
 
 
