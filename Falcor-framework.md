@@ -1,10 +1,11 @@
 * Real-time open-source rendering framework 
-- DXR, VKR abstraction layer: abstracts many common graphics operations, e.g., unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
-- targeted: rapid prototyping for researchers 
-- Rasterization, deferred (G-buffer), ray tracing genre
-- __Python scripting__ (?)
+- DXR, VKR (Linux) abstraction layer that abstracts many common graphics operations, e.g., unbiased path tracer, shader compilation, model loading, scene rendering, common rendering effects such as shadows and post-processing effects
+- targeted rapid prototyping for researchers 
+- supports rasterization, deferred (G-buffer), ray tracing genre algorithms
+- Multi-GPU Support 
+- __Python scripting__ 
 - The Latest: (RTX SDKs) DLSS, [RTX GI](https://github.com/NVIDIAGameWorks/RTXGI/tree/main), RTXDI, NRD
-- Multi-GPU Support (?)
+
 
 > P.S. OpenVR: version 3.2.1, version 4.0 onwards do not support VR ([ref](https://link.springer.com/content/pdf/10.1007/978-3-031-79212-0_4?pdf=chapter+toc)). 
 ***
